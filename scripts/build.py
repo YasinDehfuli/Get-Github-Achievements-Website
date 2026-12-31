@@ -45,6 +45,7 @@ LANGUAGES = {
     "bn": ("bn", "ltr", "README.bn.md"),
     "vi": ("vi", "ltr", "README.vi.md"),
     "pl": ("pl", "ltr", "README.pl.md"),
+    "tl": ("tl", "ltr", "README.tl.md"),
 }
 
 # id, name, badge image, difficulty, chips, requirement key, tiers key, (step index, tip key)

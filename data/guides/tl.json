@@ -1,0 +1,196 @@
+{
+ "quickdraw": [
+  {
+   "html": "<p>Gumawa ng bagong issue o pull request sa alinmang repository.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/quickdraw/quickdraw-step1.png",
+   "small": false
+  },
+  {
+   "html": "<p>Maglagay ng title at comment (opsiyonal ang comment), pagkatapos ay i-click ang Submit new issue button.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/quickdraw/quickdraw-step2.png",
+   "small": false
+  },
+  {
+   "html": "<p>Maglagay ng anumang comment (maaari ding isara ang issue o pull request nang walang comment), pagkatapos ay i-click ang Close issue o Close pull request.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/quickdraw/quickdraw-step3.png",
+   "small": false
+  },
+  {
+   "html": "<p>Tapos na! Makikita mo na ang Quickdraw sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/quickdraw/quickdraw-step4.png",
+   "small": true
+  }
+ ],
+ "yolo": [
+  {
+   "html": "<p>Buksan ang iyong repository at pumunta sa Settings.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step1.png",
+   "small": false
+  },
+  {
+   "html": "<p>Pumunta sa Collaborators at mag-imbita ng account na bibigyan mo ng access sa repository.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step2.png",
+   "small": false
+  },
+  {
+   "html": "<p>Magdagdag ng bagong branch sa iyong repository.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step3.png",
+   "small": false
+  },
+  {
+   "html": "<p>Magdagdag ng file sa bagong branch na ginawa mo.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step4.png",
+   "small": false
+  },
+  {
+   "html": "<p>Idagdag ang file, lagyan ng description ang commit, at i-commit ang iyong mga pagbabago.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step5.png",
+   "small": false
+  },
+  {
+   "html": "<p>I-click ang berdeng Compare &amp; pull request button.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step6.png",
+   "small": false
+  },
+  {
+   "html": "<p>Idagdag bilang Reviewer ang taong inimbitahan mo sa hakbang 2, pagkatapos ay i-click ang Create pull request.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step7.png",
+   "small": false
+  },
+  {
+   "html": "<p>Tiyaking naidagdag na ang iyong Reviewer, pagkatapos ay i-click ang Merge pull request bago pa niya ito i-review.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step8.png",
+   "small": false
+  },
+  {
+   "html": "<p>Tapos na! Makikita mo na ang Yolo sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/yolo/yolo-step9.png",
+   "small": true
+  }
+ ],
+ "pull-shark": [
+  {
+   "html": "<p>Pumili ng repository at i-fork ito.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step1.png",
+   "small": false
+  },
+  {
+   "html": "<p>Gumawa ng pagbabago sa iyong fork, gaya ng pagdaragdag ng file o pag-update ng code. Pagkatapos, buksan ang Pull requests tab.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step2.png",
+   "small": false
+  },
+  {
+   "html": "<p>I-click ang New pull request button.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step3.png",
+   "small": false
+  },
+  {
+   "html": "<p>Suriin ang iyong mga pagbabago, i-click ang Create pull request button upang isumite ang mga ito, at hintaying i-merge ng maintainer ng repository ang iyong pull request.</p><p>Kailangang ma-merge ang 2 sa iyong mga pull request upang makuha ang Pull Shark achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step4.png",
+   "small": false
+  },
+  {
+   "html": "<p>Kapag natupad mo na ang mga kondisyong ito, lalabas ang Pull Shark sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step5.png",
+   "small": true
+  }
+ ],
+ "pair-extraordinaire": [
+  {
+   "html": "<p>I-install ang <a href=\"https://desktop.github.com/\">GitHub Desktop</a>, pagkatapos ay idagdag ang repository na nasa iyong computer.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pair-extraordinaire/pair-step1.png",
+   "small": false
+  },
+  {
+   "html": "<p>Idagdag ang local repository, pagkatapos ay i-commit at i-push ang mga file na binago mo.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pair-extraordinaire/pair-step2.png",
+   "small": false
+  },
+  {
+   "html": "<p>Hindi kailangang gamitin ang filter box. I-click lamang ang New branch at gumawa ng bagong branch para sa iyong repository.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pair-extraordinaire/pair-step3.png",
+   "small": false
+  },
+  {
+   "html": "<p>Maglagay ng summary sa title box at magdagdag ng description. Pagkatapos, idagdag ang iyong co-author gamit ang kaniyang GitHub username. (I-commit lamang muna ang file sa iyong repository at huwag munang i-push.)</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pair-extraordinaire/pair-step4.png",
+   "small": false
+  },
+  {
+   "html": "<p>I-push ang branch at gumawa ng pull request sa iyong repository sa GitHub. Magdagdag ng Assignees, pagkatapos ay i-click ang Merge pull request button. (Matatanggap ninyong dalawa ng iyong co-author ang Pair Extraordinaire.)</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pair-extraordinaire/pair-step5.png",
+   "small": false
+  },
+  {
+   "html": "<p>Tapos na! Makikita mo na ang Pair Extraordinaire sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pair-extraordinaire/pair-step6.png",
+   "small": true
+  }
+ ],
+ "starstruck": [
+  {
+   "html": "<p>Kailangan mo lamang ng 16 na star sa isang proyektong nakarehistro sa iyong username. Dapat ibang user ang magbigay ng mga star sa iyong repository o sa repository ng iyong organization.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/starstruck/starstruck-step1.png",
+   "small": false
+  },
+  {
+   "html": "<p>Tapos na! Makikita mo na ang Starstruck sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/starstruck/starstruck-step2.png",
+   "small": true
+  }
+ ],
+ "galaxy-brain": [
+  {
+   "html": "<p>Buksan ang Discussions tab ng alinmang pampublikong repository at piliin ang Q&amp;A category (o iba pang category na may opsiyong markahan ang sagot). Hindi na binibilang ang mga sagot sa sariling Community forum ng GitHub dahil itinigil na roon ng GitHub ang mga achievement.</p>",
+   "img": null,
+   "small": false
+  },
+  {
+   "html": "<p>Sa alinmang category, maghanap ng tanong na wala pang sagot at sagutin ito.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/galaxy-brain/galaxy-step2.png",
+   "small": false
+  },
+  {
+   "html": "<p>Magbigay ng tama at kapaki-pakinabang na sagot. Kailangang piliin ng nagtanong ang iyong sagot bilang accepted answer.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/galaxy-brain/galaxy-step3.png",
+   "small": false
+  },
+  {
+   "html": "<p>Upang makuha ang Galaxy Brain, kailangang mapili bilang accepted answer ang dalawa sa iyong mga sagot.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/galaxy-brain/galaxy-step4.png",
+   "small": false
+  },
+  {
+   "html": "<p>Kapag natupad mo na ang mga kondisyong ito, lalabas ang Galaxy Brain sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/galaxy-brain/galaxy-step5.png",
+   "small": true
+  }
+ ],
+ "public-sponsor": [
+  {
+   "html": "<p>(Paalala: Upang makuha ang badge na ito, kailangan mo ng credit card at kailangan mong magbigay ng donasyon.) Buksan ang GitHub Sponsors page, pagkatapos ay i-click ang See your top dependencies button.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/public-sponsor/sponsor-step1.png",
+   "small": false
+  },
+  {
+   "html": "<p>Makikita rito ang listahan ng mga developer na maaari mong bigyan ng donasyon. (Maaari mong i-sponsor ang sinumang GitHub user na may Sponsor button sa kaniyang page.)</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/public-sponsor/sponsor-step2.png",
+   "small": false
+  },
+  {
+   "html": "<p>Kapag nakapili ka na ng nais mong i-sponsor, lalabas ang page para sa pagpili ng halaga ng iyong buwanang donasyon.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/public-sponsor/sponsor-step3.png",
+   "small": false
+  },
+  {
+   "html": "<p>Punan ang form para sa pagbabayad. Kapag nakapagbayad ka na, makikita mo ang badge sa iyong profile.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/public-sponsor/sponsor-step4.png",
+   "small": false
+  },
+  {
+   "html": "<p>Tapos na! Makikita mo na ang Public Sponsor sa listahan ng iyong mga achievement.</p>",
+   "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/public-sponsor/sponsor-step5.png",
+   "small": true
+  }
+ ]
+}

@@ -9,7 +9,7 @@ A simple, one-page website that teaches anyone how to earn GitHub achievement ba
 - **7 earnable achievements**: Quickdraw, YOLO, Pull Shark, Pair Extraordinaire, Starstruck, Galaxy Brain and Public Sponsor. Each has a difficulty tag, what you need, and a collapsible step-by-step guide with screenshots.
 - **Progress tracker**: tick off the badges you've earned (saved in your browser).
 - **More badges**: achievements still in testing, retired ones, and highlight badges.
-- **19 languages**: English, Persian, Arabic, German, French, Russian, Turkish, Dutch, Chinese, Spanish, Indonesian, Hindi, Japanese, Armenian, Swahili, Portuguese, Bengali, Vietnamese and Polish (Persian and Arabic are right-to-left). Each language has its own page, e.g. [`/fa/`](https://yasindehfuli.github.io/Get-Github-Achievements-Website/fa/).
+- **20 languages**: English, Persian, Arabic, German, French, Russian, Turkish, Dutch, Chinese, Spanish, Indonesian, Hindi, Japanese, Armenian, Swahili, Portuguese, Bengali, Vietnamese, Polish and Filipino (Persian and Arabic are right-to-left). Each language has its own page, e.g. [`/fa/`](https://yasindehfuli.github.io/Get-Github-Achievements-Website/fa/).
 
 Direct links open a guide straight away, e.g. [`#yolo`](https://yasindehfuli.github.io/Get-Github-Achievements-Website/#yolo).
 
