@@ -22,6 +22,7 @@ LANGS = {
     "fa": "fa", "ar": "ar", "de": "de", "fr": "fr", "ru": "ru", "tr": "tr",
     "nl": "nl", "chs": "zh", "es": "es", "id": "id", "hin": "hi", "ja": "ja",
     "am": "hy", "sw": "sw", "pt": "pt", "bn": "bn", "vi": "vi", "pl": "pl",
+    "tl": "tl",
 }
 
 # guide file stem -> achievement id used on the site
