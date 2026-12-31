@@ -80,12 +80,12 @@
    "small": false
   },
   {
-   "html": "<p>Click <b>Create pull request</b>.</p>",
+   "html": "<p>Click <b>New pull request</b>.</p>",
    "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step3.png",
    "small": false
   },
   {
-   "html": "<p>Submit it and wait for the maintainer to merge it. You need <b>2 merged pull requests</b>.</p>",
+   "html": "<p>Check your changes, click <b>Create pull request</b>, and wait for the maintainer to merge it. You need <b>2 merged pull requests</b>.</p>",
    "img": "https://raw.githubusercontent.com/4xmen/Get-Github-Achievements/main/assets/img/pull-shark/pull-step4.png",
    "small": false
   },
